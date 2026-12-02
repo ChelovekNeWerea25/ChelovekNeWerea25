@@ -51,10 +51,7 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=ChelovekNeWerea25&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ChelovekNeWerea25&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ChelovekNeWerea25&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+[![ChelovekNeWerea25's GitHubCard](https://githubcard.com/ChelovekNeWerea25.svg?d=Mxoy4jCoUxRS)](https://githubcard.com/ChelovekNeWerea25/card?utm_source=github&utm_medium=readme)
 
 </div>
 
